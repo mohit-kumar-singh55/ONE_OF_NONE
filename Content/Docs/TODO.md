@@ -109,7 +109,7 @@ physical animation (or try manually interpolating ragdoll)
 
 getting up animation for the victim after the contextual attack
 
-don't play contextual cinematics for npc (use IsNPC function from ICharacter)
+~~don't play contextual cinematics for npc (use IsNPC function from ICharacter)~~
 
 different level sequence for different contextual attack
 
