@@ -115,9 +115,9 @@ different level sequence for different contextual attack
 
 add sfx, camera shake, etc in each level sequence
 
-fix the チンコ視点 bug coming from the contextual camera sequence
+~~fix the チンコ視点 bug coming from the contextual camera sequence~~
 
-~~shooting is allowed only when aiming~~
+shooting is allowed only when aiming
 
 create a proper audio system including replication (i don't think multicast is a good way), audio mixer, background loading, etc)
 
@@ -127,7 +127,7 @@ fix the bug that even when one leg is taken off with gun, the player dies (which
 
 (in order to take off body parts from the dead body on client side as well, check for collision with dead body on client side and then sever it off)
 
-add effects and also change the current pistol muzzle effect
+add effects and also change the current pistol muzzle effect (because that's a hit effect)
 
 
 
