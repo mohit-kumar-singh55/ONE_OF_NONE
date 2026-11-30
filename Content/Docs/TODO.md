@@ -111,7 +111,7 @@ getting up animation for the victim after the contextual attack
 
 ~~don't play contextual cinematics for npc (use IsNPC function from ICharacter)~~
 
-different level sequence for different contextual attack
+different level sequence for different contextual attack \& separate for attacker \& victim
 
 add sfx, camera shake, etc in each level sequence
 
