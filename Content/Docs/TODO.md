@@ -129,6 +129,16 @@ fix the bug that even when one leg is taken off with gun, the player dies (which
 
 add effects and also change the current pistol muzzle effect (because that's a hit effect)
 
+disable the controls, etc when match phase turs to Finished
+
+add a little delay before going to result level
+
+add fade in and fade out when changing levels
+
+add transition level
+
+currently winner player name is hard coded in the finishoonmatch function of bp\_oongamemode, change it to actual player name
+
 
 
 
