@@ -137,7 +137,7 @@ add fade in and fade out when changing levels
 
 add transition level
 
-currently winner player name is hard coded in the finishoonmatch function of bp\_oongamemode, change it to actual player name
+implement EOS (also for player name)
 
 
 
