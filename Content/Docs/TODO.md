@@ -105,9 +105,7 @@ make the target lock talk with the contextual target lock
 
 combat idle animation during target lock
 
-physical animation (or try manually interpolating ragdoll)
-
-getting up animation for the victim after the contextual attack
+~~physical animation (or try manually interpolating ragdoll)~~
 
 ~~don't play contextual cinematics for npc (use IsNPC function from ICharacter)~~
 
@@ -143,17 +141,25 @@ implement EOS (also for player name)
 
 in hit reaction:
 
-* apply actual impulse
-* lerp back to animated state using set all bodies below physics blend weight
+* ~~apply actual impulse~~
+* ~~lerp back to animated state using set all bodies below physics blend weight~~
 * resolve the trycheckcollision function for performance \& readability
+* fix errors, check the screenshot from the notifications
+* ~~fix the impulse being too much sometimes (may be because of the extra chest impulse)~~
+* ~~and add some knockback, no matter where it got hit~~
+* getting up animation for the victim after the contextual attack
+
+
+
+sometimes, it doesn't go into spectating
+
+try disabling the camera's orient rotation when attacking, to stop player doing unnecessary rotations (only if it works)
 
 
 
 make the shopkeeper aim the players head whenever it enters the trigger
 
 shopkeeper fires back the headshot when got attacked but the player
-
-
 
 
 
