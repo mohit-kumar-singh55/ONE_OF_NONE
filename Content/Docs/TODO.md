@@ -141,6 +141,22 @@ implement EOS (also for player name)
 
 
 
+in hit reaction:
+
+* apply actual impulse
+* lerp back to animated state using set all bodies below physics blend weight
+* resolve the trycheckcollision function for performance \& readability
+
+
+
+make the shopkeeper aim the players head whenever it enters the trigger
+
+shopkeeper fires back the headshot when got attacked but the player
+
+
+
+
+
 
 
 ### IMP: After retargeting all the animations, remove the MetaHumanBodyTracker plugin but incase keep its copy somewhere
