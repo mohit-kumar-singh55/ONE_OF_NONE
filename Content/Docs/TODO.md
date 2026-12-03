@@ -144,7 +144,7 @@ in hit reaction:
 * ~~apply actual impulse~~
 * ~~lerp back to animated state using set all bodies below physics blend weight~~
 * resolve the trycheckcollision function for performance \& readability
-* fix errors, check the screenshot from the notifications
+* ~~fix errors, check the screenshot from the notifications~~
 * ~~fix the impulse being too much sometimes (may be because of the extra chest impulse)~~
 * ~~and add some knockback, no matter where it got hit~~
 * getting up animation for the victim after the contextual attack
