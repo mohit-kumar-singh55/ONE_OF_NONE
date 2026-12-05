@@ -157,9 +157,15 @@ try disabling the camera's orient rotation when attacking, to stop player doing 
 
 
 
-make the shopkeeper aim the players head whenever it enters the trigger
+~~make the shopkeeper aim the players head whenever it enters the trigger~~
 
 shopkeeper fires back the headshot when got attacked but the player
+
+
+
+shopkeeper uses its left hand to take item from counter or put them on counter, so that's why put the shopkeeper on the left side of the shop
+
+place a mini computer screen kind of monitor on the right side of counter and show the price of the current purchase (like if sold something, show +250, if bought something, show -250)
 
 
 
