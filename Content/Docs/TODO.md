@@ -167,6 +167,8 @@ shopkeeper uses its left hand to take item from counter or put them on counter, 
 
 place a mini computer screen kind of monitor on the right side of counter and show the price of the current purchase (like if sold something, show +250, if bought something, show -250)
 
+add blood dripping from the body parts hanging in the shop
+
 
 
 
