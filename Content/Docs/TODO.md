@@ -119,7 +119,7 @@ add sfx, camera shake, etc in each level sequence
 
 create a proper audio system including replication (i don't think multicast is a good way), audio mixer, background loading, etc)
 
-add the 回避、perry 
+add the 回避、perry
 
 fix the bug that even when one leg is taken off with gun, the player dies (which should not happen)
 
@@ -168,6 +168,12 @@ shopkeeper uses its left hand to take item from counter or put them on counter, 
 place a mini computer screen kind of monitor on the right side of counter and show the price of the current purchase (like if sold something, show +250, if bought something, show -250)
 
 add blood dripping from the body parts hanging in the shop
+
+
+
+interactable high light is showing only on the server side, fix it
+
+detached body parts after buying have there simulate physics on the client side, fix it
 
 
 
