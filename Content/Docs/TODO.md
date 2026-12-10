@@ -171,9 +171,9 @@ add blood dripping from the body parts hanging in the shop
 
 
 
-interactable high light is showing only on the server side, fix it
+interactable high light is showing only on the server side, fix it with multicast
 
-detached body parts after buying have there simulate physics on the client side, fix it
+detached body parts after buying have there simulate physics on the client side, fix it with multicast
 
 
 
