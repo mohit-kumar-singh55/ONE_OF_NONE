@@ -171,9 +171,13 @@ add blood dripping from the body parts hanging in the shop
 
 
 
-interactable high light is showing only on the server side, fix it with multicast
+~~interactable high light is showing only on the server side, fix it with multicast~~
 
-detached body parts after buying have there simulate physics on the client side, fix it with multicast
+instead of interactable high light, use the Fresnel material and for the item showcase in shop, use the static mesh body parts
+
+make the weapon base class the parent class of detached body part, to use them as weapon as well
+
+~~detached body parts after buying have there simulate physics on the client side, fix it with multicast~~
 
 
 
