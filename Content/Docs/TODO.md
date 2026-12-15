@@ -165,7 +165,7 @@ shopkeeper fires back the headshot when got attacked but the player
 
 shopkeeper uses its left hand to take item from counter or put them on counter, so that's why put the shopkeeper on the left side of the shop
 
-place a mini computer screen kind of monitor on the right side of counter and show the price of the current purchase (like if sold something, show +250, if bought something, show -250)
+~~place a mini computer screen kind of monitor on the right side of counter~~ and show the price of the current purchase (like if sold something, show +250, if bought something, show -250)
 
 add blood dripping from the body parts hanging in the shop
 
@@ -173,13 +173,21 @@ add blood dripping from the body parts hanging in the shop
 
 ~~interactable high light is showing only on the server side, fix it with multicast~~
 
-instead of interactable high light, use the Fresnel material and for the item showcase in shop, use the static mesh body parts
+~~instead of interactable high light, use the Fresnel material and for the item showcase in shop, use the static mesh body parts~~
 
-make the weapon base class the parent class of detached body part, to use them as weapon as well
+~~make the weapon base class the parent class of detached body part, to use them as weapon as well~~
 
 ~~detached body parts after buying have there simulate physics on the client side, fix it with multicast~~
 
+~~for some reason, there is no cached weapon definition set for the detached body parts when called equip weapon function~~
 
+
+
+add controller vibrations
+
+
+
+way of inputting the player name using controller : for each character there is a separate input field and on each field when you press up/down button, the characters will go next/back like : B <- C -> D
 
 
 
