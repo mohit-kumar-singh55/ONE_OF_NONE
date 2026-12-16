@@ -163,7 +163,7 @@ shopkeeper fires back the headshot when got attacked but the player
 
 
 
-shopkeeper uses its left hand to take item from counter or put them on counter, so that's why put the shopkeeper on the left side of the shop
+shopkeeper uses its left hand to take item from counter or put them on counter, ~~so that's why put the shopkeeper on the left side of the shop~~
 
 ~~place a mini computer screen kind of monitor on the right side of counter~~ and show the price of the current purchase (like if sold something, show +250, if bought something, show -250)
 
@@ -183,7 +183,11 @@ add blood dripping from the body parts hanging in the shop
 
 
 
-create a new common parent class for weapon base \& detachedbodypart and put the common functionalities like refreshweaponattachment, etc into it \& then in bpc combat, take it as equipped weapon
+~~create a new common parent class for weapon base \& detachedbodypart and put the common functionalities like refreshweaponattachment, etc into it \& then in bpc combat, take it as equipped weapon~~
+
+
+
+add on screen blood \& vignette effect on damage
 
 
 
