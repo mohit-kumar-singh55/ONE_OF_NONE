@@ -183,6 +183,10 @@ add blood dripping from the body parts hanging in the shop
 
 
 
+create a new common parent class for weapon base \& detachedbodypart and put the common functionalities like refreshweaponattachment, etc into it \& then in bpc combat, take it as equipped weapon
+
+
+
 add controller vibrations
 
 
