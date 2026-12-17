@@ -209,5 +209,9 @@ way of inputting the player name using controller : for each character there is 
 
 
 
+**Note: for some reason, the "Item Data" in every shop item gets reset every time we reopen the UE**
+
+
+
 ### IMP: After retargeting all the animations, remove the MetaHumanBodyTracker plugin but incase keep its copy somewhere
 
