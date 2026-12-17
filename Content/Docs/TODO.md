@@ -151,12 +151,6 @@ in hit reaction:
 
 
 
-sometimes, it doesn't go into spectating
-
-try disabling the camera's orient rotation when attacking, to stop player doing unnecessary rotations (only if it works)
-
-
-
 ~~make the shopkeeper aim the players head whenever it enters the trigger~~
 
 shopkeeper fires back the headshot when got attacked but the player
@@ -184,6 +178,20 @@ add blood dripping from the body parts hanging in the shop
 
 
 ~~create a new common parent class for weapon base \& detachedbodypart and put the common functionalities like refreshweaponattachment, etc into it \& then in bpc combat, take it as equipped weapon~~
+
+
+
+**unable to pickup the dropped weapon is because of the simulate physics \& enabled gravity. maybe its not syncing when equipping weapon**
+
+detached body part's position is not synching maybe because of skeletal mesh. maybe just don't use skeletal mesh for detached body part at all, it might fix many existing bugs
+
+currently:
+
+* both server \& client are able to pickup a dropped weapon but its visual is still just lying there
+* client is not able to pickup dropped body parts
+* server is able to pickup dropped body parts but it looks like its position was not snapped to the socket. its maybe because its simulate physics \& collisions are still enabled even after pickup
+* sometimes, it doesn't go into spectating
+* try disabling the camera's orient rotation when attacking, to stop player doing unnecessary rotations (only if it works)
 
 
 
