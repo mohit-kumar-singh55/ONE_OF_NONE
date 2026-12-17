@@ -197,6 +197,8 @@ currently:
 
 add on screen blood \& vignette effect on damage
 
+play thrilling bgm only when in fight
+
 
 
 add controller vibrations
