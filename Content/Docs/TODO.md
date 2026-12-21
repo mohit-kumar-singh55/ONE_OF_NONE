@@ -195,7 +195,7 @@ currently:
 
 
 
-weapon/item dropping key
+weapon/item dropping input
 
 
 
