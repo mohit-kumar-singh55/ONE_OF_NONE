@@ -201,7 +201,7 @@ add picking and weapon switching animations
 
 
 
-weapon/item dropping input
+~~weapon/item dropping input~~
 
 
 
