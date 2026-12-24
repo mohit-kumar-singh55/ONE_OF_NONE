@@ -197,6 +197,8 @@ currently:
 
 
 
+allow reattaching the severed body part to own body if holding one
+
 add picking and weapon switching animations
 
 
@@ -213,9 +215,15 @@ play thrilling bgm only when in fight
 
 add controller vibrations
 
+consider re-adding strong knockback on hit that makes the enemy fly back
+
 
 
 way of inputting the player name using controller : for each character there is a separate input field and on each field when you press up/down button, the characters will go next/back like : B <- C -> D
+
+
+
+post processing, especially in the result scene
 
 
 
