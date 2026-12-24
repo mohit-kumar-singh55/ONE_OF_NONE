@@ -185,7 +185,7 @@ add blood dripping from the body parts hanging in the shop
 
 ~~detached body part's position is not synching maybe because of skeletal mesh.~~ 
 
-maybe just don't use skeletal mesh for detached body part at all, it might fix many existing bugs
+~~maybe just don't use skeletal mesh for detached body part at all, it might fix many existing bugs~~
 
 ~~currently:~~
 
