@@ -187,12 +187,12 @@ add blood dripping from the body parts hanging in the shop
 
 maybe just don't use skeletal mesh for detached body part at all, it might fix many existing bugs
 
-currently:
+~~currently:~~
 
 * ~~both server \& client are able to pickup a dropped weapon but its visual is still just lying there~~
 * ~~client is not able to pickup dropped body parts~~
 * ~~server is able to pickup dropped body parts but it looks like its position was not snapped to the socket. its maybe because its simulate physics \& collisions are still enabled even after pickup~~
-* sometimes, it doesn't go into spectating
+* ~~sometimes, it doesn't go into spectating (maybe that's only when in lobby)~~
 * ~~try disabling the camera's orient rotation when attacking, to stop player doing unnecessary rotations (only if it works)~~
 
 
@@ -213,7 +213,7 @@ play thrilling bgm only when in fight
 
 
 
-add controller vibrations
+~~add controller vibrations~~
 
 consider re-adding strong knockback on hit that makes the enemy fly back
 
