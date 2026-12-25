@@ -207,8 +207,9 @@ add picking and weapon switching animations
 
 
 
-body parts are not visible after purchase in shop on client side (but they are actually there) (its because of the component replicates ON for the detached mesh, if we OFF it, it is visible correctly but we need it ON for syncing the position \& rotation of detached mesh)
+~~body parts are not visible after purchase in shop on client side (but they are actually there) (its because of the component replicates ON for the detached mesh, if we OFF it, it is visible correctly but we need it ON for syncing the position \& rotation of detached mesh)~~
 
+&#x09;~~Fixed somehow by first keeping the component replicates ON by default for detached mesh \& turning if OFF only when spawning from the shop \& turning it back to ON when equipping it~~
 
 
 ~~weapon idle animations~~
