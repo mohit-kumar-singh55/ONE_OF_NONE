@@ -207,7 +207,11 @@ add picking and weapon switching animations
 
 
 
-weapon idle animations
+body parts are not visible after purchase in shop on client side (but they are actually there)
+
+
+
+~~weapon idle animations~~
 
 shop ui
 
