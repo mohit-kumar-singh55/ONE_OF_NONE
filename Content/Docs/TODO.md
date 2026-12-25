@@ -199,7 +199,27 @@ add blood dripping from the body parts hanging in the shop
 
 allow reattaching the severed body part to own body if holding one
 
+try if we can also replace the head body part to a new one while the player is alive
+
+
+
 add picking and weapon switching animations
+
+
+
+weapon idle animations
+
+shop ui
+
+weapon specific attacks and animations
+
+equipped weapons should be visible to player itself only
+
+drop all equipped weapons when player dies
+
+detach all the body parts when player dies due to grenade
+
+change the camera vibration \& controller vibration for handgun recoil
 
 
 
