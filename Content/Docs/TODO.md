@@ -220,7 +220,7 @@ weapon specific attacks and animations
 
 equipped weapons should be visible to player itself only
 
-drop all equipped weapons when player dies
+~~drop all equipped weapons when player dies~~
 
 detach all the body parts when player dies due to grenade
 
