@@ -181,21 +181,54 @@ add blood dripping from the body parts hanging in the shop
 
 
 
-**unable to pickup the dropped weapon is because of the simulate physics \& enabled gravity. maybe its not syncing when equipping weapon**
+~~unable to pickup the dropped weapon is because of the simulate physics \& enabled gravity. maybe its not syncing when equipping weapon~~
 
-detached body part's position is not synching maybe because of skeletal mesh. maybe just don't use skeletal mesh for detached body part at all, it might fix many existing bugs
+~~detached body part's position is not synching maybe because of skeletal mesh.~~ 
 
-currently:
+~~maybe just don't use skeletal mesh for detached body part at all, it might fix many existing bugs~~
 
-* both server \& client are able to pickup a dropped weapon but its visual is still just lying there
-* client is not able to pickup dropped body parts
-* server is able to pickup dropped body parts but it looks like its position was not snapped to the socket. its maybe because its simulate physics \& collisions are still enabled even after pickup
-* sometimes, it doesn't go into spectating
-* try disabling the camera's orient rotation when attacking, to stop player doing unnecessary rotations (only if it works)
+~~currently:~~
+
+* ~~both server \& client are able to pickup a dropped weapon but its visual is still just lying there~~
+* ~~client is not able to pickup dropped body parts~~
+* ~~server is able to pickup dropped body parts but it looks like its position was not snapped to the socket. its maybe because its simulate physics \& collisions are still enabled even after pickup~~
+* ~~sometimes, it doesn't go into spectating (maybe that's only when in lobby)~~
+* ~~try disabling the camera's orient rotation when attacking, to stop player doing unnecessary rotations (only if it works)~~
 
 
 
-weapon/item dropping input
+allow reattaching the severed body part to own body if holding one
+
+try if we can also replace the head body part to a new one while the player is alive
+
+
+
+add picking and weapon switching animations
+
+
+
+~~body parts are not visible after purchase in shop on client side (but they are actually there) (its because of the component replicates ON for the detached mesh, if we OFF it, it is visible correctly but we need it ON for syncing the position \& rotation of detached mesh)~~
+
+&#x09;~~Fixed somehow by first keeping the component replicates ON by default for detached mesh \& turning if OFF only when spawning from the shop \& turning it back to ON when equipping it~~
+
+
+~~weapon idle animations~~
+
+shop ui
+
+weapon specific attacks and animations
+
+equipped weapons should be visible to player itself only
+
+~~drop all equipped weapons when player dies~~
+
+detach all the body parts when player dies due to grenade
+
+change the camera vibration \& controller vibration for handgun recoil
+
+
+
+~~weapon/item dropping input~~
 
 
 
@@ -205,11 +238,17 @@ play thrilling bgm only when in fight
 
 
 
-add controller vibrations
+~~add controller vibrations~~
+
+consider re-adding strong knockback on hit that makes the enemy fly back
 
 
 
 way of inputting the player name using controller : for each character there is a separate input field and on each field when you press up/down button, the characters will go next/back like : B <- C -> D
+
+
+
+post processing, especially in the result scene
 
 
 
